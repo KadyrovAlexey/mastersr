@@ -85,7 +85,7 @@ public class Logger {
 
         // Отправляем всем обработчикам
         for (MessageHandler handler : handlers) {
-            handler.handle(fullMessage);
+            handler.log(fullMessage);
         }
     }
 
