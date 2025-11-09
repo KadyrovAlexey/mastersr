@@ -23,7 +23,7 @@ public class Task04Main {
 
                 // проверяем каждое слово - можно ли его превратить в число
                 if (isNumber(word)) {
-                    // заменяем запятые на точки для правильного формата
+                    // заменяем зпятые на точки для правильного формата
                     String numberStr = word.replace(',', '.');
                     double num = Double.parseDouble(numberStr);
                     total += num;
