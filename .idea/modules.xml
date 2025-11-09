@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/mastersr.iml" filepath="$PROJECT_DIR$/mastersr.iml" />
+      <module fileurl="file://$PROJECT_DIR$/mastersr.iml" filepath="$PROJECT_DIR$/mastersr.iml" group="mastersr" />
     </modules>
   </component>
 </project>
