@@ -28,7 +28,7 @@ public class Lucky {
                 }
 
                 try {
-                    Thread.sleep(1);//
+                    Thread.sleep(1);// ваппвпавпав
                 }catch (Exception e){}
             }
         }
